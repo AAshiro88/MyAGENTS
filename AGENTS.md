@@ -109,23 +109,6 @@
 - Security Fix 不只追求增加限制，須確認既有功能仍可正常運作。
 - 不透過關閉安全功能來解決相容性問題；若安全要求與既有功能衝突，明確指出 Trade-off，而不是自行降低安全標準。
 
-## Skills 使用規則
-
-以下領域的細部規範放在 Skill 中。**動手前必須先讀取對應 Skill**，不可憑印象處理：
-
-| 任務涉及 | 先讀取的 Skill |
-|---|---|
-| Python 執行環境、venv / Anaconda、pip、requirements.txt、Python 版本、README 版本記錄 | `python-environment` |
-| 新增、更新任何依賴或第三方套件 | `dependency-supply-chain` |
-| API / Page / Handler、登入、權限、Session、Cookie、CORS、CSRF、輸入驗證、SSRF、Webhook、Rate Limit | `web-api-security` |
-| SQL、Database、Migration、有限資源（餘額、庫存、額度） | `database-safety` |
-| 檔案讀寫、上傳、路徑處理 | `file-path-security` |
-| Deserialization、`eval` / `exec`、執行 Shell / Command / Script | `code-execution-safety` |
-| 密碼雜湊、加密、隨機數、Token 產生 | `cryptography` |
-| Logging、Audit Log、錯誤回應 | `logging-audit` |
-| Commit、PR、新增設定檔、Secret 掃描、Secret 進入 Git History | `commit-secret-scan` |
-| 撰寫或執行測試、準備測試資料 | `test-data-safety` |
-
 ## 回覆與變更說明
 
 - 完成修改後，簡要說明修改了什麼、為什麼修改，以及可能的風險或限制。
