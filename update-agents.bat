@@ -7,7 +7,7 @@ title Update Agent files from MyAGENTS
 ::   - %USERPROFILE%\.claude           <- branch claude   (CLAUDE.md)
 ::   - %USERPROFILE%\.codex            <- branch master   (AGENTS.md)
 ::   - %USERPROFILE%\.config\opencode  <- branch opencode (AGENTS.md)
-::   - %USERPROFILE%\.gemini           <- branch master   (AGENTS.md for Antigravity)
+::   - %USERPROFILE%\.gemini\config    <- branch master   (AGENTS.md for Antigravity)
 :: Any target whose directory does not exist on this computer is skipped.
 :: Source: https://github.com/AAshiro88/MyAGENTS
 :: Uses fast-forward only; local changes are never overwritten.
@@ -28,7 +28,7 @@ if errorlevel 1 (
 call :update_repo "claude" "%USERPROFILE%\.claude" "claude"
 call :update_repo "codex" "%USERPROFILE%\.codex" "master"
 call :update_repo "opencode" "%USERPROFILE%\.config\opencode" "opencode"
-call :update_repo "antigravity" "%USERPROFILE%\.gemini" "master"
+call :update_repo "antigravity" "%USERPROFILE%\.gemini\config" "master"
 
 :finish
 echo.
